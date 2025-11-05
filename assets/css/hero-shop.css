@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url("/assets/Images/Sharp.jpg");
+  background-repeat: no-repeat;
+}
+.container {
+  width: 1440px;
+  font-family: "Montserrat";
+  text-align: center;
+}
+.orta-kisim {
+  color: #ffffff;
+  opacity: 1;
+  margin-bottom: 313.5px;
+  margin-left: 15px;
+}
+.baslik {
+  font-weight: 600;
+  font-size: 80px;
+  margin-top: 313.5px;
+  margin-bottom: 5px;
+}
+.alt-baslik {
+  font-weight: 600;
+  font-size: 30px;
+  margin-bottom: 33px;
+}
+.buton {
+  display: inline-block;
+  background-color: #094bac;
+  text-decoration: none;
+  color: #ffffff;
+  padding: 16px 40px;
+  border-radius: 32px;
+  font-weight: 600;
+  font-size: 23px;
+}
